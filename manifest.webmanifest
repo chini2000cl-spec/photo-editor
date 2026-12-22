@@ -1,0 +1,16 @@
+{
+  "name": "長截圖拼接及編輯工具",
+  "short_name": "長截圖拼接",
+  "description": "把好幾張截圖接成一張長圖或排版，加上標註後下載。圖片只在你的瀏覽器裡處理，不會上傳。",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0d9488",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
