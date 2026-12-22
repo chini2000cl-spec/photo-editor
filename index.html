@@ -5181,6 +5181,9 @@
         if (selectedShape.type === 'text') {
           openInlineEditor(selectedShape);
         }
+        // 放好之後馬上重畫（點一下就完成的編號，之前要等下一個動作才看得到），圖層清單也一起更新
+        updateUIForSelection();
+        autoStitch();
         // 注意：此處已移除繪製完自動切換回選取的邏輯，現在可以連續繪製
       }
     });
