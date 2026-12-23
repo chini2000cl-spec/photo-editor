@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>照片怎麼調色？調亮度、套濾鏡、局部提亮｜長截圖拼接及編輯工具</title>
+  <meta name="description" content="在瀏覽器裡調整照片的亮度、對比和色溫，套用濾鏡，或只提亮臉部。多張照片可以一起調，下載時分開存。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="長截圖拼接及編輯工具">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="照片怎麼調色？調亮度、套濾鏡、局部提亮">
+  <meta property="og:description" content="在瀏覽器裡調整照片的亮度、對比和色溫，套用濾鏡，或只提亮臉部。多張照片可以一起調，下載時分開存。">
+  <meta property="og:url" content="https://chini2000cl-spec.github.io/photo-editor/guide/photo-retouch.html">
+  <meta property="og:image" content="https://chini2000cl-spec.github.io/photo-editor/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#0d9488">
+  <!-- 樣式：Tailwind 3.4.17 預先編譯。修改 class 後需重新編譯這段 -->
+  <style id="tailwind-offline">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.collapse{visibility:collapse}.mx-auto{margin-left:auto;margin-right:auto}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.h-7{height:1.75rem}.min-h-screen{min-height:100vh}.w-7{width:1.75rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-3{row-gap:.75rem}.rounded-2xl{border-radius:1rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(13 148 136/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-\[max\(1\.5rem\2c env\(safe-area-inset-bottom\)\)\]{padding-bottom:max(1.5rem,env(safe-area-inset-bottom))}.pt-\[max\(0\.625rem\2c env\(safe-area-inset-top\)\)\]{padding-top:max(.625rem,env(safe-area-inset-top))}.font-sans{font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji}.text-2xl{font-size:1.5rem;line-height:2rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.leading-snug{line-height:1.375}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.hover\:text-indigo-700:hover{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:px-10{padding-left:2.5rem;padding-right:2.5rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}</style>
+  <style>
+    .ico { width: 1em; height: 1em; display: inline-block; flex: none; vertical-align: -0.15em; }
+    .btn { display: inline-flex; align-items: center; gap: .25em; padding: .05em .45em; margin: 0 .1em; border: 1px solid #cbd5e1; border-radius: .4em; background: #fff; color: #334155; font-size: .9em; font-weight: 600; white-space: nowrap; line-height: 1.6; }
+    article { line-height: 1.85; }
+    article h2 { font-size: 1.25rem; font-weight: 700; color: #0f172a; margin: 2.5rem 0 .75rem; line-height: 1.4; }
+    article h3 { font-weight: 700; color: #1e293b; margin: 1.25rem 0 .25rem; line-height: 1.5; }
+    article p { margin: .5rem 0; }
+    article ul { list-style: disc; padding-left: 1.4rem; margin: .5rem 0; }
+    article li { margin: .3rem 0; }
+    article a.link { color: #0f766e; text-decoration: underline; text-underline-offset: 4px; }
+    article figure { margin: 1rem 0 1.5rem; }
+    article figure img { width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: .75rem; background: #fff; }
+    article figcaption { font-size: .8125rem; color: #64748b; margin-top: .4rem; }
+    article table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .75rem 0; }
+    article th, article td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid #e2e8f0; }
+    article th { color: #475569; font-weight: 600; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-100 font-sans text-slate-700 flex flex-col">
+  <header class="bg-white border-b border-slate-200 px-4 py-2.5 pt-[max(0.625rem,env(safe-area-inset-top))]">
+    <div class="max-w-5xl mx-auto sm:px-4 flex items-center gap-2">
+      <a href="../index.html" class="flex items-center gap-2 text-slate-800 hover:text-indigo-700"><img src="../icons/favicon.svg" alt="" class="w-7 h-7 rounded-md"><span class="text-sm font-bold">長截圖拼接及編輯工具</span></a>
+    </div>
+  </header>
+  <main class="flex-1 w-full max-w-3xl mx-auto px-4 py-6 sm:py-10">
+    <article class="bg-white border border-slate-200 rounded-2xl px-4 py-6 sm:px-10 sm:py-10">
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">照片怎麼調色？調亮度、套濾鏡、局部提亮</h1>
+<p style="margin-top:1rem"><a href="../editor.html?task=retouch" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-5 py-2.5 rounded-xl">開始調色</a></p>
+<h2>不知道從哪裡開始？</h2>
+<p>先按 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5l1.9 5.1L18 10.5l-5.1 1.9L11 17.5l-1.9-5.1L4 10.5l5.1-1.9z"/><path d="M18.5 15v5M16 17.5h5"/></svg>自動</span>，工具會依照這張照片調整。不滿意再照下面的表微調，一次動一兩項就好。</p>
+<table><tr><th>照片的問題</th><th>先試這個</th></tr>
+<tr><td>整張太暗</td><td>「亮度」往右</td></tr>
+<tr><td>背光，臉太黑</td><td>「陰影」往右，只提亮暗的地方</td></tr>
+<tr><td>天空太白，看不到雲</td><td>「亮部」往左</td></tr>
+<tr><td>灰灰的，沒有精神</td><td>「對比」和「飽和度」往右一點</td></tr>
+<tr><td>室內燈光偏黃</td><td>「色溫」往左</td></tr>
+<tr><td>想要柔和的感覺</td><td>「淡化」往右一點</td></tr></table>
+<h2>三種調整方式</h2>
+<h3>調整</h3>
+<p>先點項目，再拉滑桿。在滑桿上點兩下會回到 0。按住 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>原圖</span> 可以對照調整前的樣子。</p>
+<figure><a href="img/ret-1.webp"><img src="img/ret-1.webp" width="1536" height="960" loading="lazy" alt="修圖面板的調整分頁，有亮度、對比、陰影、亮部、飽和度、色溫和淡化"></a><figcaption>「調整」分頁：先選項目，再拉滑桿。</figcaption></figure>
+<h3>濾鏡</h3>
+<p>有鮮豔、暖色、冷色、清透、膠片、復古和黑白。縮圖就是你的照片套用後的樣子，點一下就會套用，之後還能再微調。</p>
+<figure><a href="img/ret-2.webp"><img src="img/ret-2.webp" width="1536" height="960" loading="lazy" alt="濾鏡分頁，照片套用復古濾鏡"></a><figcaption>「濾鏡」分頁：這裡套用了「復古」。</figcaption></figure>
+<h3>局部</h3>
+<p>只想改一個地方時，選提亮、壓暗、美膚或上色，直接在照片上塗。同一層重複塗不會越來越深，要更明顯就加「強度」，或按「＋ 新塗層」再疊一層。塗錯了用「擦掉」。</p>
+<figure><a href="img/ret-3.webp"><img src="img/ret-3.webp" width="1536" height="960" loading="lazy" alt="局部分頁，在照片的一部分塗上提亮效果"></a><figcaption>「局部」分頁：在山坡塗一筆「提亮」。</figcaption></figure>
+<h2>一次調好幾張</h2>
+<p>同一個場景拍的照片，先調好一張，再按「套用到全部照片」，整組色調就會一致。用 ‹ › 切換照片，個別再微調。下載時每張會分開存成檔案。</p>
+<h2>常見問題</h2><h3>原本的照片會被改掉嗎？</h3><p>不會。所有調整都是在瀏覽器裡的副本上做，下載的是新檔案，你裝置裡的原檔不會變。</p><h3>下載後會變小嗎？</h3><p>選 PNG 100% 或 JPG 100% 會保留原本的尺寸。照片特別大（例如 iPhone 上超過 1,600 萬像素）時，會自動縮小到瀏覽器能處理的大小。</p><h3>可以套用到只有一部分的照片嗎？</h3><p>目前「套用到全部照片」會套到清單裡的每一張。只想套幾張時，先放那幾張就好。</p><h3>手機可以用嗎？</h3><p>可以。在照片上點兩下會打開修圖面板，局部塗抹直接用手指。</p><h2>其他教學</h2><ul><li><a class="link" href="long-screenshot.html">長截圖拼接教學</a></li><li><a class="link" href="photo-collage.html">拼圖排版教學</a></li></ul>
+    </article>
+  </main>
+  <footer class="border-t border-slate-200 bg-white px-4 py-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-sm text-slate-600">
+    <div class="max-w-5xl mx-auto sm:px-4 flex flex-wrap gap-x-5 gap-y-3">
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../guide/long-screenshot.html">長截圖拼接教學</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../guide/photo-collage.html">拼圖排版教學</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../guide/photo-retouch.html">照片調色教學</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../about.html">關於</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../privacy.html">隱私權政策</a>
+      <span class="w-full text-xs text-slate-500">圖片只在你的瀏覽器裡處理，不會上傳。</span>
+    </div>
+  </footer>
+</body>
+</html>

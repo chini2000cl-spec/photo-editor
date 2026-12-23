@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>拼圖怎麼排？把多張照片拼成一張｜長截圖拼接及編輯工具</title>
+  <meta name="description" content="最多 8 張照片排成一張拼圖，有 IG 貼文、限時動態、FB 分享和 A4 尺寸，可以調間距、圓角和照片位置。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="長截圖拼接及編輯工具">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="拼圖怎麼排？把多張照片拼成一張">
+  <meta property="og:description" content="最多 8 張照片排成一張拼圖，有 IG 貼文、限時動態、FB 分享和 A4 尺寸，可以調間距、圓角和照片位置。">
+  <meta property="og:url" content="https://chini2000cl-spec.github.io/photo-editor/guide/photo-collage.html">
+  <meta property="og:image" content="https://chini2000cl-spec.github.io/photo-editor/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#0d9488">
+  <!-- 樣式：Tailwind 3.4.17 預先編譯。修改 class 後需重新編譯這段 -->
+  <style id="tailwind-offline">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.collapse{visibility:collapse}.mx-auto{margin-left:auto;margin-right:auto}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.h-7{height:1.75rem}.min-h-screen{min-height:100vh}.w-7{width:1.75rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-3{row-gap:.75rem}.rounded-2xl{border-radius:1rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(13 148 136/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-\[max\(1\.5rem\2c env\(safe-area-inset-bottom\)\)\]{padding-bottom:max(1.5rem,env(safe-area-inset-bottom))}.pt-\[max\(0\.625rem\2c env\(safe-area-inset-top\)\)\]{padding-top:max(.625rem,env(safe-area-inset-top))}.font-sans{font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji}.text-2xl{font-size:1.5rem;line-height:2rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.leading-snug{line-height:1.375}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.hover\:text-indigo-700:hover{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:px-10{padding-left:2.5rem;padding-right:2.5rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}</style>
+  <style>
+    .ico { width: 1em; height: 1em; display: inline-block; flex: none; vertical-align: -0.15em; }
+    .btn { display: inline-flex; align-items: center; gap: .25em; padding: .05em .45em; margin: 0 .1em; border: 1px solid #cbd5e1; border-radius: .4em; background: #fff; color: #334155; font-size: .9em; font-weight: 600; white-space: nowrap; line-height: 1.6; }
+    article { line-height: 1.85; }
+    article h2 { font-size: 1.25rem; font-weight: 700; color: #0f172a; margin: 2.5rem 0 .75rem; line-height: 1.4; }
+    article h3 { font-weight: 700; color: #1e293b; margin: 1.25rem 0 .25rem; line-height: 1.5; }
+    article p { margin: .5rem 0; }
+    article ul { list-style: disc; padding-left: 1.4rem; margin: .5rem 0; }
+    article li { margin: .3rem 0; }
+    article a.link { color: #0f766e; text-decoration: underline; text-underline-offset: 4px; }
+    article figure { margin: 1rem 0 1.5rem; }
+    article figure img { width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: .75rem; background: #fff; }
+    article figcaption { font-size: .8125rem; color: #64748b; margin-top: .4rem; }
+    article table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .75rem 0; }
+    article th, article td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid #e2e8f0; }
+    article th { color: #475569; font-weight: 600; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-100 font-sans text-slate-700 flex flex-col">
+  <header class="bg-white border-b border-slate-200 px-4 py-2.5 pt-[max(0.625rem,env(safe-area-inset-top))]">
+    <div class="max-w-5xl mx-auto sm:px-4 flex items-center gap-2">
+      <a href="../index.html" class="flex items-center gap-2 text-slate-800 hover:text-indigo-700"><img src="../icons/favicon.svg" alt="" class="w-7 h-7 rounded-md"><span class="text-sm font-bold">長截圖拼接及編輯工具</span></a>
+    </div>
+  </header>
+  <main class="flex-1 w-full max-w-3xl mx-auto px-4 py-6 sm:py-10">
+    <article class="bg-white border border-slate-200 rounded-2xl px-4 py-6 sm:px-10 sm:py-10">
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">拼圖怎麼排？把多張照片拼成一張</h1>
+<p style="margin-top:1rem"><a href="../editor.html?task=grid" class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-5 py-2.5 rounded-xl">開始排拼圖</a></p>
+<h2>先決定要放在哪裡</h2>
+<p>先選尺寸，再挑版型，之後就不用重新調整。</p>
+<table><tr><th>用途</th><th>建議尺寸</th></tr>
+<tr><td>IG 貼文</td><td>直式 4:5（1080 × 1350）或方形 1:1（1080 × 1080）</td></tr>
+<tr><td>限時動態、手機桌布</td><td>直式 9:16（1080 × 1920）</td></tr>
+<tr><td>FB 分享連結的圖</td><td>橫式 1.91:1（1200 × 628）</td></tr>
+<tr><td>簡報、影片封面</td><td>橫式 16:9（1920 × 1080）</td></tr>
+<tr><td>列印</td><td>A4 直式或橫式（300dpi）</td></tr></table>
+<p>都不合用時，選「自訂…」輸入自己要的寬和高。</p>
+<h2>三個步驟</h2>
+<h3>1. 放入照片，選版型</h3>
+<p>最多 8 張。版型會依照張數變化，點一下縮圖就能換。</p>
+<figure><a href="img/grid-1.webp"><img src="img/grid-1.webp" width="1536" height="960" loading="lazy" alt="四張照片排成方形拼圖，左邊可以選尺寸和版型"></a><figcaption>放入四張照片，左邊選尺寸和版型。</figcaption></figure>
+<h3>2. 調整間距和位置</h3>
+<p>「間距」是照片之間的距離，「外框」是最外圈的留白，「圓角」讓邊角變圓。照片被切到重點時，按 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg>調整位置</span>，直接在格子裡拖曳照片，好了再按 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>完成調整</span>。</p>
+<figure><a href="img/grid-2.webp"><img src="img/grid-2.webp" width="1536" height="960" loading="lazy" alt="加大間距和圓角後的拼圖，正在調整照片位置"></a><figcaption>加大間距和圓角，正在調整照片位置。</figcaption></figure>
+<h3>3. 下載</h3>
+<p>按 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M8 11l4 4 4-4"/><path d="M5 20h14"/></svg>下載圖片</span>。照片拼圖選 JPG，檔案會比 PNG 小很多。</p>
+<h2>想再疊一張小圖或 Logo</h2>
+<p>按 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11V7a2 2 0 00-2-2H5.500a2 2 0 00-2 2v10a2 2 0 002 2H12"/><circle cx="8.5" cy="9.8" r="1.5"/><path d="M4 17l4.8-4.8 3.5 3.5 2.2-2.2"/><path d="M18 14.500v6M15 17.500h6"/></svg>加圖片</span>，選「疊在圖片上面」。疊上去的圖可以拖曳移動，拉角落縮放，也能加外框和陰影。不想疊了，點那張圖再按 <span class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v7.5"/><path d="M8.8 7.5l3.2 3.2 3.2-3.2"/><rect x="4" y="14" width="16" height="6.5" rx="1.5"/></svg>加回版型</span>。</p>
+<figure><a href="img/grid-3.webp"><img src="img/grid-3.webp" width="1536" height="960" loading="lazy" alt="加圖片的選擇視窗，可以選加到版型或疊在圖片上面"></a><figcaption>「加到版型」會多一格，「疊在圖片上面」可以自由擺放。</figcaption></figure>
+<h2>常見問題</h2><h3>怎麼交換兩張照片的位置？</h3><p>在圖片清單拖曳「☰」改變順序，版型裡的位置就會跟著換。手機可以按 ▲ ▼。</p><h3>照片太暗，可以在這裡調嗎？</h3><p>可以。在照片上點兩下就會打開修圖面板，不用離開拼圖。</p><h3>放超過 8 張會怎樣？</h3><p>拼圖只會用清單的前 8 張，其他的還會留在清單裡。想全部放進去，可以改用長截圖拼接，把照片由上往下接。</p><h3>背景可以換顏色嗎？</h3><p>可以。在「背景」選顏色，或按「吸色」從照片裡取一個顏色。</p><h2>其他教學</h2><ul><li><a class="link" href="long-screenshot.html">長截圖拼接教學</a></li><li><a class="link" href="photo-retouch.html">照片調色教學</a></li></ul>
+    </article>
+  </main>
+  <footer class="border-t border-slate-200 bg-white px-4 py-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-sm text-slate-600">
+    <div class="max-w-5xl mx-auto sm:px-4 flex flex-wrap gap-x-5 gap-y-3">
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../guide/long-screenshot.html">長截圖拼接教學</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../guide/photo-collage.html">拼圖排版教學</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../guide/photo-retouch.html">照片調色教學</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../about.html">關於</a>
+      <a class="hover:text-indigo-700 hover:underline underline-offset-4" href="../privacy.html">隱私權政策</a>
+      <span class="w-full text-xs text-slate-500">圖片只在你的瀏覽器裡處理，不會上傳。</span>
+    </div>
+  </footer>
+</body>
+</html>
